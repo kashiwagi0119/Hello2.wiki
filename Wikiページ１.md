@@ -1,3 +1,5 @@
+タイトル２
+
 Welcome to the Hello2 wiki!
 
 # h1
